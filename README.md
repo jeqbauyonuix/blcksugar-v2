@@ -1,6 +1,6 @@
 # BLCK SUGAR
 
-A single-page café website for Cabuyao, Laguna. Built with Next.js App Router, React, strict TypeScript, Tailwind CSS, Motion and Lucide. Only the navigation toggle and menu filter need client-side React. The photos and typography are hosted locally.
+A café website for Cabuyao, Laguna with a homepage and a dedicated [menu page](src/app/menu/page.tsx). Built with Next.js App Router, React, strict TypeScript, Tailwind CSS, Motion and Lucide. The photos and typography are hosted locally.
 
 ## Local development
 
@@ -43,7 +43,7 @@ The canonical link appears only when `SITE_URL` is configured. The JSON-LD lists
 ## Content and launch checks
 
 - Update business details, navigation and Facebook in [site.ts](src/config/site.ts). The visible address and Google Maps destination share the same source. Confirm the street address and the pin it resolves to with BLCK SUGAR.
-- Confirm the drinks and food categories in [menu.ts](src/data/menu.ts). The initial overview shows both rows with Drinks highlighted. Choose a category to filter. Choose the active category again or use Show all to reset.
+- Confirm the drinks and food categories in [menu.ts](src/data/menu.ts). The dedicated menu opens with All selected. The homepage shows both rows with Drinks highlighted. Choose a category to filter. Choose the active category again or use Show all to reset.
 - The brief supplies no pastry list. The Pastries control offers an inquiry through the [official Facebook page](https://www.facebook.com/profile.php?id=61559819525283). Instagram and TikTok remain unlinked until the business provides verified URLs.
 - Approve the concept photography or replace it with actual products and premises. If the hero changes, update the social preview, the WebP source and all three AVIF sizes together. The page makes no claims about hours, prices or ratings.
 
